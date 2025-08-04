@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAO Ambulance Services - Professional Emergency Medical Transportation</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-primary { background-color: #1e40af; }
+        .text-primary { color: #1e40af; }
+        .border-primary { border-color: #1e40af; }
+        .bg-primary-light { background-color: #3b82f6; }
+        .bg-primary-dark { background-color: #1e3a8a; }
+        .hover-primary:hover { background-color: #1e40af; color: white; }
+        .section-padding { padding: 4rem 0; }
+        .animate-fade-in { animation: fadeIn 0.8s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .gradient-bg { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); }
+        .service-card { transition: all 0.3s ease; border: 2px solid transparent; }
+        .service-card:hover { border-color: #1e40af; transform: translateY(-5px); }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <i class="fas fa-ambulance text-primary text-3xl mr-3"></i>
+                    <h1 class="text-2xl font-bold text-primary">RAO Ambulance Services</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-primary transition duration-300">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition duration-300">Services</a>
+                    <a href="#team" class="text-gray-700 hover:text-primary transition duration-300">Team</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition duration-300">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white section-padding mt-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="animate-fade-in">
+                <h2 class="text-5xl font-bold mb-6">Professional Emergency Medical Transportation</h2>
+                <p class="text-xl mb-8 max-w-3xl mx-auto">Your trusted partner in emergency medical care. Available 24/7 with rapid response times and certified medical professionals.</p>
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-6">
+                    <a href="tel:+923100007867"><button class="bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition duration-300">
+                        <i class="fas fa-phone mr-2"></i>Call Emergency
+                    </button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">About RAO Ambulance Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Committed to providing professional and reliable emergency medical transportation services when you need them most.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1612776572997-76cc42e058c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1025&q=80" alt="RAO Ambulance Services Team" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-primary mb-6">Your Trusted Medical Transportation Partner</h3>
+                    <p class="text-lg text-gray-700 mb-6">With years of experience in emergency medical services, RAO Ambulance Services has built a reputation for excellence in patient care and rapid response. Our commitment to saving lives drives everything we do.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary text-xl mr-4"></i>
+                            <span class="text-lg">Licensed and certified medical professionals</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary text-xl mr-4"></i>
+                            <span class="text-lg">State-of-the-art medical equipment</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary text-xl mr-4"></i>
+                            <span class="text-lg">24/7 emergency response coverage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Why Choose RAO Ambulance Services</h2>
+                <p class="text-xl text-gray-600">Excellence in emergency medical care with unmatched professionalism</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-clock text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Rapid Response Time</h3>
+                    <p class="text-gray-600">Our strategically located fleet ensures quick response times in emergencies. We understand that every minute counts.</p>
+                </div>
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-user-md text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Certified Professionals</h3>
+                    <p class="text-gray-600">Our team consists of highly trained paramedics and EMTs with extensive experience in emergency medical care.</p>
+                </div>
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-heartbeat text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Modern Equipment</h3>
+                    <p class="text-gray-600">Our ambulances are equipped with the latest medical technology to provide the best possible care during transport.</p>
+                </div>
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-heart text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Compassionate Care</h3>
+                    <p class="text-gray-600">We treat every patient with dignity and respect, providing compassionate care during their time of need.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services -->
+    <section id="services" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Comprehensive Emergency Medical Transportation</h2>
+                <p class="text-xl text-gray-600">Professional medical transport with state-of-the-art equipment and highly trained professionals available 24/7</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-ambulance text-primary text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Emergency Response</h3>
+                    <p class="text-gray-600 mb-4">24/7 rapid emergency response with fully equipped ambulances and trained paramedics.</p>
+                    <ul class="text-sm text-gray-600">
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Immediate dispatch</li>
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Advanced life support</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Critical care transport</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-hospital text-primary text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Hospital Transfer</h3>
+                    <p class="text-gray-600 mb-4">Safe and comfortable inter-facility transfers with continuous medical monitoring.</p>
+                    <ul class="text-sm text-gray-600">
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Inter-facility transport</li>
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Specialized care teams</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Medical monitoring</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-heartbeat text-primary text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Advanced Life Support</h3>
+                    <p class="text-gray-600 mb-4">Critical care transport with advanced medical equipment and specialized care teams.</p>
+                    <ul class="text-sm text-gray-600">
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Cardiac monitoring</li>
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Ventilator support</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>IV therapy</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-calendar-check text-primary text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Scheduled Transport</h3>
+                    <p class="text-gray-600 mb-4">Pre-planned medical transportation for appointments and routine treatments.</p>
+                    <ul class="text-sm text-gray-600">
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Dialysis appointments</li>
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Chemotherapy sessions</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Routine check-ups</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-users text-primary text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Event Coverage</h3>
+                    <p class="text-gray-600 mb-4">Professional medical standby services for events and gatherings.</p>
+                    <ul class="text-sm text-gray-600">
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Sports events</li>
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Corporate events</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Public gatherings</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg service-card">
+                    <i class="fas fa-headset text-primary text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">24/7 Dispatch</h3>
+                    <p class="text-gray-600 mb-4">Round-the-clock emergency dispatch center for immediate response coordination.</p>
+                    <ul class="text-sm text-gray-600">
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>GPS tracking</li>
+                        <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i>Real-time updates</li>
+                        <li><i class="fas fa-check text-primary mr-2"></i>Emergency coordination</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Response Details -->
+    <section class="section-padding gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Emergency Response Excellence</h2>
+                <p class="text-xl">When every second counts, we're ready to respond</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-20 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone-alt text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Call Received</h3>
+                    <p class="text-lg">Emergency call answered within 10 seconds</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-20 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-route text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Dispatch</h3>
+                    <p class="text-lg">Ambulance dispatched within 90 seconds</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-20 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Arrival</h3>
+                    <p class="text-lg">Average response time: 8-12 minutes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Life Support -->
+    <section class="section-padding">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-primary mb-6">Advanced Life Support Capabilities</h2>
+                    <p class="text-lg text-gray-700 mb-6">Our advanced life support units are equipped with cutting-edge medical technology and staffed by highly trained paramedics capable of providing critical care during transport.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-heartbeat text-primary text-2xl mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="text-xl font-bold text-primary mb-2">Cardiac Care</h4>
+                                <p class="text-gray-600">12-lead ECG monitoring, defibrillation, and advanced cardiac life support protocols</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lungs text-primary text-2xl mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="text-xl font-bold text-primary mb-2">Respiratory Support</h4>
+                                <p class="text-gray-600">Ventilator support, oxygen therapy, and airway management capabilities</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-syringe text-primary text-2xl mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="text-xl font-bold text-primary mb-2">Medication Administration</h4>
+                                <p class="text-gray-600">IV therapy, emergency medications, and pain management protocols</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold text-primary mb-6 text-center">Equipment Inventory</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center">
+                            <i class="fas fa-heartbeat text-primary text-2xl mb-2"></i>
+                            <p class="font-semibold">Cardiac Monitor</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-wind text-primary text-2xl mb-2"></i>
+                            <p class="font-semibold">Ventilator</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-bolt text-primary text-2xl mb-2"></i>
+                            <p class="font-semibold">Defibrillator</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-pills text-primary text-2xl mb-2"></i>
+                            <p class="font-semibold">Drug Kit</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-oxygen text-primary text-2xl mb-2"></i>
+                            <p class="font-semibold">Oxygen Supply</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-tint text-primary text-2xl mb-2"></i>
+                            <p class="font-semibold">IV Equipment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hospital Transfer Services -->
+    <section class="section-padding bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Inter-Facility Transfer Services</h2>
+                <p class="text-xl text-gray-600">Safe, comfortable, and medically supervised transfers between healthcare facilities</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-hospital text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">ICU Transfers</h3>
+                    <p class="text-gray-600">Critical care patient transfers with specialized monitoring and life support equipment</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-wheelchair text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Specialty Care</h3>
+                    <p class="text-gray-600">Transfers to specialized treatment centers for specific medical conditions</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-bed text-primary text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Discharge Transport</h3>
+                    <p class="text-gray-600">Safe transport home or to rehabilitation facilities after hospital discharge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section-padding">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Our Professional Team</h2>
+                <p class="text-xl text-gray-600">Highly trained medical professionals dedicated to saving lives</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center bg-white p-6 rounded-lg shadow-lg">
+                    <i class="fas fa-user-md text-primary text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-2">Licensed Paramedics</h3>
+                    <p class="text-gray-600">Advanced life support certified with years of emergency experience</p>
+                </div>
+                <div class="text-center bg-white p-6 rounded-lg shadow-lg">
+                    <i class="fas fa-ambulance text-primary text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-2">EMT Specialists</h3>
+                    <p class="text-gray-600">Emergency Medical Technicians trained in basic and intermediate life support</p>
+                </div>
+                <div class="text-center bg-white p-6 rounded-lg shadow-lg">
+                    <i class="fas fa-headset text-primary text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-2">Dispatch Team</h3>
+                    <p class="text-gray-600">24/7 emergency coordinators ensuring rapid response and communication</p>
+                </div>
+                <div class="text-center bg-white p-6 rounded-lg shadow-lg">
+                    <i class="fas fa-tools text-primary text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-primary mb-2">Technical Support</h3>
+                    <p class="text-gray-600">Maintenance team ensuring all equipment is in perfect working condition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-xl">Testimonials from those we've had the honor to serve</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-20 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-quote-left text-2xl mr-3"></i>
+                        <div>
+                            <h4 class="font-bold">Ahmed F.</h4>
+                            <p class="text-sm opacity-80">Satisfied Client</p>
+                        </div>
+                    </div>
+                    <p class="text-lg">The RAO Ambulance team arrived within minutes of our call. Their professionalism and compassion during a very stressful situation made all the difference. We cannot thank them enough for their exceptional service.</p>
+                </div>
+                <div class="bg-white bg-opacity-20 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-quote-left text-2xl mr-3"></i>
+                        <div>
+                            <h4 class="font-bold">Dr. Sarah Khan</h4>
+                            <p class="text-sm opacity-80">Emergency Physician</p>
+                        </div>
+                    </div>
+                    <p class="text-lg">RAO Ambulance Services provides consistently excellent patient care. Their paramedics are well-trained and their equipment is top-notch. I trust them with my most critical patients.</p>
+                </div>
+                <div class="bg-white bg-opacity-20 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-quote-left text-2xl mr-3"></i>
+                        <div>
+                            <h4 class="font-bold">Hospital Administrator</h4>
+                            <p class="text-sm opacity-80">City General Hospital</p>
+                        </div>
+                    </div>
+                    <p class="text-lg">For inter-facility transfers, RAO Ambulance is our preferred partner. Their reliability and professional standards are exactly what we need for our patients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Statistics -->
+    <section class="section-padding bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Our Impact in Numbers</h2>
+                <p class="text-xl text-gray-600">Delivering excellence in emergency medical services</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg">
+                    <i class="fas fa-ambulance text-primary text-4xl mb-4"></i>
+                    <h3 class="text-4xl font-bold text-primary mb-2">50+</h3>
+                    <p class="text-lg text-gray-600">Emergency Calls Daily</p>
+                </div>
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg">
+                    <i class="fas fa-clock text-primary text-4xl mb-4"></i>
+                    <h3 class="text-4xl font-bold text-primary mb-2">8 Min</h3>
+                    <p class="text-lg text-gray-600">Average Response Time</p>
+                </div>
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg">
+                    <i class="fas fa-users text-primary text-4xl mb-4"></i>
+                    <h3 class="text-4xl font-bold text-primary mb-2">10,000+</h3>
+                    <p class="text-lg text-gray-600">Lives Saved</p>
+                </div>
+                <div class="text-center bg-white p-8 rounded-lg shadow-lg">
+                    <i class="fas fa-star text-primary text-4xl mb-4"></i>
+                    <h3 class="text-4xl font-bold text-primary mb-2">98%</h3>
+                    <p class="text-lg text-gray-600">Patient Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Area -->
+    <section class="section-padding">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Service Coverage Area</h2>
+                <p class="text-xl text-gray-600">Comprehensive emergency medical services across the region</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6">Areas We Serve</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-primary text-xl mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Metropolitan Area</h4>
+                                <p class="text-gray-600">Complete coverage of the city and surrounding suburbs</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-road text-primary text-xl mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Highway Network</h4>
+                                <p class="text-gray-600">Emergency response along major highways and routes</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-building text-primary text-xl mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Industrial Areas</h4>
+                                <p class="text-gray-600">Specialized response for workplace emergencies</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-home text-primary text-xl mr-4"></i>
+                            <div>
+                                <h4 class="font-bold">Residential Communities</h4>
+                                <p class="text-gray-600">Dedicated service to all residential neighborhoods</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-primary text-white p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-center">Response Time Commitment</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b border-white border-opacity-30 pb-2">
+                            <span>Urban Areas</span>
+                            <span class="font-bold">6-10 minutes</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white border-opacity-30 pb-2">
+                            <span>Suburban Areas</span>
+                            <span class="font-bold">8-12 minutes</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white border-opacity-30 pb-2">
+                            <span>Rural Areas</span>
+                            <span class="font-bold">12-18 minutes</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>Highway Response</span>
+                            <span class="font-bold">10-15 minutes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    
+
+    <!-- Contact Us -->
+    <section id="contact" class="section-padding">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Contact Us</h2>
+                <p class="text-xl text-gray-600">Get in touch with our team for emergency services or general inquiries</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6">Get in Touch</h3>
+                    <p class="text-lg text-gray-700 mb-8">For emergency services, please call our 24/7 hotline. Our team is available around the clock to respond to your needs.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Emergency Hotline</h4>
+                                <p class="text-gray-600">1041</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Email Support</h4>
+                                <p class="text-gray-600">contact@raoambulanceservices.com</p>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="flex items-center">
+                            <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Operating Hours</h4>
+                                <p class="text-gray-600">24 hours a day, 7 days a week</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold text-primary mb-6">Schedule a Service</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Service Type</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary">
+                                <option>Scheduled Transport</option>
+                                <option>Hospital Transfer</option>
+                                <option>Event Coverage</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary-dark transition duration-300">
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-dark text-white section-padding">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-ambulance text-3xl mr-3"></i>
+                        <h3 class="text-2xl font-bold">RAO Ambulance Services</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">Professional emergency medical transportation services available 24/7. Your life is our priority.</p>
+                    <div class="flex space-x-4">
+                        <i class="fab fa-facebook text-2xl hover:text-blue-400 cursor-pointer"></i>
+                        <i class="fab fa-twitter text-2xl hover:text-blue-400 cursor-pointer"></i>
+                        <i class="fab fa-instagram text-2xl hover:text-pink-400 cursor-pointer"></i>
+                        <i class="fab fa-linkedin text-2xl hover:text-blue-400 cursor-pointer"></i>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition duration-300">About Us</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition duration-300">Our Services</a></li>
+                        <li><a href="#team" class="text-gray-300 hover:text-white transition duration-300">Our Team</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition duration-300">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><span class="text-gray-300">Emergency Response</span></li>
+                        <li><span class="text-gray-300">Hospital Transfer</span></li>
+                        <li><span class="text-gray-300">Advanced Life Support</span></li>
+                        <li><span class="text-gray-300">Event Coverage</span></li>
+                        <li><span class="text-gray-300">Scheduled Transport</span></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Emergency Contact</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <span class="text-gray-300">+92 310 000 7867</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span class="text-gray-300">info@raoambulance.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock mr-3"></i>
+                            <span class="text-gray-300">Available 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 RAO Ambulance Services. <a href="https://www.kaleemify.com">Build by Kaleemify</a></p>
+                <p class="text-gray-400 mt-2">Licensed and certified medical professionals dedicated to saving lives.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Form submission handler
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your request! We will contact you shortly.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
